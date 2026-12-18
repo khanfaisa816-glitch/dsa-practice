@@ -1,0 +1,39 @@
+# Compiled binaries
+*.exe
+*.out
+*.app
+*.dll
+*.so
+*.dylib
+
+# Object and library files
+*.o
+*.obj
+*.a
+*.lib
+*.pdb
+*.ilk
+*.exp
+*.idb
+
+# Build output directories
+build/
+out/
+bin/
+obj/
+
+# Editor / generated files
+.vs/
+.vscode/
+tempCodeRunnerFile.cpp
+tempCodeRunnerFile.*
+*.user
+*.suo
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
